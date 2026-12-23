@@ -20,7 +20,7 @@ Dein Skin trägt jetzt überall seinen Namen, im Beispiel *Neon Night*, und stat
 
 ## 2. Ändere ihn und sieh zu
 
-**Öffne die Spielwiese** mit dem ersten Link in dem Kasten. Sie fragt zuerst, wessen Code sie ausführen darf: deinen. Dann spielt dein Skin ein aufgezeichnetes Spiel, neben seinem Code. Ändere etwas, und du siehst es sofort.
+**Öffne die Spielwiese** mit dem ersten Link in dem Kasten. Sie kann nicht wissen, dass der Skin deiner ist, darum fragt sie zuerst: Wähle **Diesen Skin zeigen**. Dann spielt er ein aufgezeichnetes Spiel, neben seinem Code. Ändere etwas, und du siehst es sofort.
 
 <img src=".github/setup/playground.de.webp" alt="Die Spielwiese: links die Anzeigetafel mit dem Skin, darunter Knöpfe, die zu einer 180, einem Überwerfen oder einem gewonnenen Leg führen, und rechts sein Code mit einem Feld für jede Farbe" width="100%">
 
@@ -35,7 +35,7 @@ Probier zuerst eins davon:
 
 Oder fang neu an und zeichne etwas ganz anderes: Alles, was dein Bild wissen kann, etwa die Darts im Board, die Marks im Cricket oder wer als Nächstes wirft, steht in [homedarts-skin.d.ts](homedarts-skin.d.ts), jeweils mit einem Kommentar auf Englisch.
 
-**Behalte es:** Markiere den ganzen Code und kopiere ihn. Öffne den zweiten Link in dem Kasten, *deine Datei auf GitHub*, setz den Code dort an die Stelle des alten und wähle **Commit changes**. GitHub nennt jede gespeicherte Änderung einen *Commit*, und du kannst zu jedem zurück.
+**Behalte es, bevor du die Seite schließt,** denn die Spielwiese vergisst einen Skin von GitHub: Markiere den ganzen Code und kopiere ihn. Öffne den zweiten Link in dem Kasten, *deine Datei auf GitHub*, setz den Code dort an die Stelle des alten und wähle **Commit changes**. GitHub nennt jede gespeicherte Änderung einen *Commit*, und du kannst zu jedem zurück.
 
 **Du sagst lieber, was du willst?** Wähle in der Spielwiese *Für eine KI kopieren*, füg es in einen Chat ein und beschreib deinen Skin. Eine KI, die in deinem Repository arbeitet, etwa Claude Code oder Copilot, findet alles Nötige in [AGENTS.md](AGENTS.md): *Mach mir einen Skin, der wie ein alter Flipper aussieht.*
 

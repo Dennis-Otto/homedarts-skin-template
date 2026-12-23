@@ -5,7 +5,7 @@
 > [!TIP]
 > **Your skin runs. These are your next steps.** Only this box is for you: it goes away when you publish.
 >
-> 1. **[Open your skin in the playground](https://dennis-otto.github.io/homedarts-for-autodarts/playground/index.html?repo={address})**, let it run, change something, and copy the code.
+> 1. **[Open your skin in the playground](https://dennis-otto.github.io/homedarts-for-autodarts/playground/index.html?repo={address})**, select *Show this skin*, change something, and copy the code before you close the page.
 > 2. **[Open your file on GitHub](https://github.com/{address}/edit/main/dist/{repository}.js)**, put the code in place of the old one, and select *Commit changes*.
 > 3. [Put it on your scoreboard](#install-it), as everybody else will.
 > 4. [Change this page](https://github.com/{address}/edit/main/README.md): say below in a sentence what your skin looks like.
@@ -25,6 +25,8 @@ A look for the scoreboard of [HomeDarts for Autodarts](https://github.com/Dennis
 ![Killer with {name}](pictures/killer-tv.png)
 
 ## Install it
+
+You need [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts-for-autodarts) 2.13 or newer.
 
 [![Open your Home Assistant instance and show this skin in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner={owner}&repository={repository}&category=plugin)
 

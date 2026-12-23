@@ -61,7 +61,7 @@ const styles = `
     game({ game, match, darts, visit, room }, ui) {
       const many = game.sides.length > 4;
       const columns = room.width < room.height ? (many ? 2 : 1) : many ? Math.ceil(game.sides.length / 2) : game.sides.length;
-      // What to do now, such as T20 T19 D12 or Bust. A training game has only its target.
+      // What to do now, such as T20 T19 D12 or Bust. HomeDarts 2.13 has only the target in training.
       const words = game.shortNote || (game.target ? ui.target(game.target) : "");
       const player = (side, index) => ui.html`
         <div class="side ${side.up && "up"} ${side.up && visit.bust && "bust"} ${side.out && "out"}" style="--color: ${COLORS[index]}" data-key=${side.key}>

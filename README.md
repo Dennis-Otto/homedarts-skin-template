@@ -20,7 +20,7 @@ Your skin now has its name everywhere, *Neon Night* in the example, and this gui
 
 ## 2. Change it, and see it
 
-**Open the playground** with the first link in that box. It asks first whose code it may run: yours. Then your skin plays a recorded game, beside its code. Change something, and you see it at once.
+**Open the playground** with the first link in that box. It can't know that the skin is yours, so it asks first: select **Show this skin**. Then it plays a recorded game, beside its code. Change something, and you see it at once.
 
 <img src=".github/setup/playground.webp" alt="The playground: on the left the scoreboard with the skin, below it buttons that lead to a 180, a bust or a won leg, and on the right its code with a field for each color" width="100%">
 
@@ -35,7 +35,7 @@ Try one of these first:
 
 Or begin anew and draw something quite different: all that your picture can know, such as the darts in the board, the marks in Cricket or who throws next, is in [homedarts-skin.d.ts](homedarts-skin.d.ts), with a comment for each.
 
-**Keep it:** select all of the code and copy it. Open the second link in the box, *your file on GitHub*, put the code in place of the old one there, and select **Commit changes**. GitHub calls every saved change a *commit*, and you can go back to each of them.
+**Keep it before you close the page,** as the playground forgets a skin from GitHub: select all of the code and copy it. Open the second link in the box, *your file on GitHub*, put the code in place of the old one there, and select **Commit changes**. GitHub calls every saved change a *commit*, and you can go back to each of them.
 
 **You would rather say what you want?** Select *Copy for an AI* in the playground, paste it into a chat and describe your skin. An AI that works in your repository, such as Claude Code or Copilot, finds all it needs in [AGENTS.md](AGENTS.md): *Make me a skin that looks like an old pinball machine.*
 
