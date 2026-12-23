@@ -20,7 +20,7 @@ Your skin now has its name everywhere, *Neon Night* in the example, and this gui
 
 ## 2. Change it, and see it
 
-**Open the playground** with the first link in that box. Your skin runs there in a recorded game, beside its code. Change something, and you see it at once.
+**Open the playground** with the first link in that box. It asks first whose code it may run: yours. Then your skin plays a recorded game, beside its code. Change something, and you see it at once.
 
 <img src=".github/setup/playground.webp" alt="The playground: on the left the scoreboard with the skin, below it buttons that lead to a 180, a bust or a won leg, and on the right its code with a field for each color" width="100%">
 
@@ -32,6 +32,8 @@ Try one of these first:
 | What flies in after three darts | `surprise`: write a line for three darts in the 20, or for 100 points |
 | Everything around the picture | `colors`, near the end |
 | Bigger, rounder, wilder | `styles`, in CSS |
+
+Or begin anew and draw something quite different: all that your picture can know, such as the darts in the board, the marks in Cricket or who throws next, is in [homedarts-skin.d.ts](homedarts-skin.d.ts), with a comment for each.
 
 **Keep it:** select all of the code and copy it. Open the second link in the box, *your file on GitHub*, put the code in place of the old one there, and select **Commit changes**. GitHub calls every saved change a *commit*, and you can go back to each of them.
 
@@ -72,7 +74,7 @@ Then open **Actions → Publish → Run workflow**, say what is new, and select 
 | --- | --- |
 | `dist/` | Your skin: everything in this folder, and nothing else, reaches the people who install it |
 | `README.md` | What people read about your skin |
-| `pictures/` | Pictures for the readme. *Publish* takes them anew, those that you leave there |
+| `pictures/` | Pictures for the readme. *Publish* takes those anew that the check knows, such as `501-tv.png`, and leaves your own alone. All of its names are in the pictures of a check |
 | `homedarts-skin.d.ts` | Every field that a skin can use, with a comment for each |
 | `hacs.json` | The name of your skin in the Marketplace |
 | `AGENTS.md`, `CLAUDE.md` | For an AI that works on your skin |
@@ -82,13 +84,14 @@ Then open **Actions → Publish → Run workflow**, say what is new, and select 
 
 A skin can have more: settings, fonts, sounds, a canvas, 3D. [How skins work](https://dennis-otto.github.io/homedarts-for-autodarts/skins.html) explains all of it.
 
-- **More files** go into `dist/` as well, side by side without folders. `ui.file("board.svg")` is the address of one.
+- **More files** go into `dist/` as well, side by side without folders: open it on GitHub, and select **Add file → Upload files**. In the code, `ui.file("board.svg")` is the address of one.
 - **A build**, for a skin in many modules or with a library: add a `package.json` with its lock file. The check then runs `npm run build` and `npm test`, and tells you when `dist/` isn't what the build makes. *Publish* writes the version into `package.json` too, so let your build take it from there.
 
 ## Something is wrong?
 
 - **The readme is still this guide.** Open **Actions → Set up my skin → Run workflow**. It leaves alone what you have changed.
 - **The Marketplace finds no skin in the repository.** The file in `dist/` has to have the name of the repository. Whoever renames the repository renames the file too.
+- **You want another name.** It is in three places: `name` in your code, `hacs.json` and the readme. The `id` stays once you have published: it is in the dashboards of the people who use your skin.
 - **The scoreboard shows the standard look.** Under *Look*, the list says why, behind the name of your skin.
 - **Something else?** [Ask here](https://github.com/Dennis-Otto/homedarts-skin-template/issues).
 

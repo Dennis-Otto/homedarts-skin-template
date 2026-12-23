@@ -27,6 +27,8 @@ jobs:
       # The Marketplace looks for one certain file. Without it, nobody can install the skin.
       - name: Look for the file that the Marketplace installs
         run: |
+          # In its first minute, a new repository gives the file its name, see setup.yml.
+          if [ -d .github/setup ]; then exit 0; fi
           file="$(jq -r '.filename // empty' hacs.json)"
           file="dist/${file:-${GITHUB_REPOSITORY#*/}.js}"
           if [ ! -f "$file" ]; then

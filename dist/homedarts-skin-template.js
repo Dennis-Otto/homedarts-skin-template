@@ -36,7 +36,7 @@ const styles = `
   .name { font-size: min(14cqh, 12cqw); max-width: 90%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .score { font-size: min(48cqh, 36cqw); line-height: 1; font-weight: 800; color: var(--color); animation: pop .3s; }
   .up .score { color: inherit; }
-  .cricket .score { font-size: min(32cqh, 30cqw); }
+  .cricket .score, .killer .score { font-size: min(32cqh, 27cqw); }
   .marks { font-size: min(9cqh, 8cqw); max-width: 90%; display: flex; flex-wrap: wrap; justify-content: center; gap: .1em 1em; }
   .marks .dead { opacity: .4; }
   .note { font-size: min(13cqh, 12cqw); max-width: 94%; min-height: 1.1em; }
@@ -74,7 +74,7 @@ const styles = `
       // Cricket has marks as well: three of them close a number.
       const mark = (row, count) => ui.html`<span class=${row.dead && "dead"}>${row.name} ${["·", "/", "X", "Ⓧ"][count]}</span>`;
       const marks = (rows, side) => ui.html`<div class="marks">${rows.map((row, index) => mark(row, side.marks[index]))}</div>`;
-      return ui.html`<div class="wall ${game.mode}" style="--columns: ${columns}">${game.sides.map(player)}</div>`;
+      return ui.html`<div class="wall ${game.mode} ${game.kind}" style="--columns: ${columns}">${game.sides.map(player)}</div>`;
     },
   },
 });

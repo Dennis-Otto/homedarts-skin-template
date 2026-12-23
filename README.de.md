@@ -20,7 +20,7 @@ Dein Skin trägt jetzt überall seinen Namen, im Beispiel *Neon Night*, und stat
 
 ## 2. Ändere ihn und sieh zu
 
-**Öffne die Spielwiese** mit dem ersten Link in dem Kasten. Dein Skin läuft dort in einem aufgezeichneten Spiel, neben seinem Code. Ändere etwas, und du siehst es sofort.
+**Öffne die Spielwiese** mit dem ersten Link in dem Kasten. Sie fragt zuerst, wessen Code sie ausführen darf: deinen. Dann spielt dein Skin ein aufgezeichnetes Spiel, neben seinem Code. Ändere etwas, und du siehst es sofort.
 
 <img src=".github/setup/playground.de.webp" alt="Die Spielwiese: links die Anzeigetafel mit dem Skin, darunter Knöpfe, die zu einer 180, einem Überwerfen oder einem gewonnenen Leg führen, und rechts sein Code mit einem Feld für jede Farbe" width="100%">
 
@@ -32,6 +32,8 @@ Probier zuerst eins davon:
 | Was nach drei Darts hereinfliegt | `surprise`: Schreib eine Zeile für drei Darts in der 20 oder für 100 Punkte |
 | Alles rund um das Bild | `colors`, fast am Ende |
 | Größer, runder, wilder | `styles`, in CSS |
+
+Oder fang neu an und zeichne etwas ganz anderes: Alles, was dein Bild wissen kann, etwa die Darts im Board, die Marks im Cricket oder wer als Nächstes wirft, steht in [homedarts-skin.d.ts](homedarts-skin.d.ts), jeweils mit einem Kommentar auf Englisch.
 
 **Behalte es:** Markiere den ganzen Code und kopiere ihn. Öffne den zweiten Link in dem Kasten, *deine Datei auf GitHub*, setz den Code dort an die Stelle des alten und wähle **Commit changes**. GitHub nennt jede gespeicherte Änderung einen *Commit*, und du kannst zu jedem zurück.
 
@@ -72,7 +74,7 @@ Vor dem ersten Mal:
 | --- | --- |
 | `dist/` | Dein Skin: Alles in diesem Ordner, und nichts anderes, kommt zu denen, die ihn installieren |
 | `README.md` | Was andere über deinen Skin lesen |
-| `pictures/` | Bilder für die Readme. *Publish* macht sie neu, soweit du sie dort lässt |
+| `pictures/` | Bilder für die Readme. *Publish* macht die neu, die die Prüfung kennt, etwa `501-tv.png`, und lässt deine eigenen in Ruhe. Alle ihre Namen stehen in den Bildern einer Prüfung |
 | `homedarts-skin.d.ts` | Jedes Feld, das ein Skin nutzen kann, mit einem Kommentar dazu |
 | `hacs.json` | Der Name deines Skins im Marketplace |
 | `AGENTS.md`, `CLAUDE.md` | Für eine KI, die an deinem Skin arbeitet |
@@ -82,13 +84,14 @@ Vor dem ersten Mal:
 
 Ein Skin kann mehr haben: Einstellungen, Schriften, Töne, eine Zeichenfläche, 3D. [Wie Skins funktionieren](https://dennis-otto.github.io/homedarts-for-autodarts/de/skins.html) erklärt das alles.
 
-- **Mehr Dateien** kommen auch in `dist/`, nebeneinander und ohne Ordner. `ui.file("board.svg")` ist die Adresse einer davon.
+- **Mehr Dateien** kommen auch in `dist/`, nebeneinander und ohne Ordner: Öffne ihn auf GitHub und wähle **Add file → Upload files**. Im Code ist `ui.file("board.svg")` die Adresse einer davon.
 - **Ein Build,** für einen Skin aus vielen Modulen oder mit einer Bibliothek: Leg eine `package.json` mit ihrer Lock-Datei dazu. Die Prüfung führt dann `npm run build` und `npm test` aus und sagt dir, wenn in `dist/` nicht liegt, was der Build macht. *Publish* schreibt die Version auch in `package.json`, also lass deinen Build sie von dort nehmen.
 
 ## Etwas stimmt nicht?
 
 - **Die Readme ist noch diese Anleitung.** Öffne **Actions → Set up my skin → Run workflow**. Was du geändert hast, bleibt.
 - **Der Marketplace findet keinen Skin in dem Repository.** Die Datei in `dist/` muss so heißen wie das Repository. Wer das Repository umbenennt, benennt auch die Datei um.
+- **Du willst einen anderen Namen.** Er steht an drei Stellen: `name` in deinem Code, `hacs.json` und die Readme. Die `id` bleibt, sobald du veröffentlicht hast: Sie steht in den Dashboards derer, die deinen Skin nutzen.
 - **Die Anzeigetafel sieht aus wie immer.** Unter *Aussehen* sagt die Liste, warum, hinter dem Namen deines Skins.
 - **Etwas anderes?** [Frag hier](https://github.com/Dennis-Otto/homedarts-skin-template/issues).
 

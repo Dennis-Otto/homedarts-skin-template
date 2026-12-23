@@ -5,15 +5,15 @@
 > [!TIP]
 > **Your skin runs. These are your next steps.** Only this box is for you: it goes away when you publish.
 >
-> 1. **[Open your skin in the playground](https://dennis-otto.github.io/homedarts-for-autodarts/playground/index.html?repo={address})**, change something, and copy the code.
+> 1. **[Open your skin in the playground](https://dennis-otto.github.io/homedarts-for-autodarts/playground/index.html?repo={address})**, let it run, change something, and copy the code.
 > 2. **[Open your file on GitHub](https://github.com/{address}/edit/main/dist/{repository}.js)**, put the code in place of the old one, and select *Commit changes*.
 > 3. [Put it on your scoreboard](#install-it), as everybody else will.
-> 4. Say below in a sentence what your skin looks like: [change this page](https://github.com/{address}/edit/main/README.md).
-> 5. **[Publish it](https://github.com/{address}/actions/workflows/publish.yml)** with the button *Run workflow*.
+> 4. [Change this page](https://github.com/{address}/edit/main/README.md): say below in a sentence what your skin looks like.
+> 5. **[Publish it](https://github.com/{address}/actions/workflows/publish.yml)** with the button *Run workflow*. That takes new pictures as well: those below still show the skin that you began with.
 >
 > Each step in detail, and what else you can do: [the guide](https://github.com/Dennis-Otto/homedarts-skin-template#readme), also [in German](https://github.com/Dennis-Otto/homedarts-skin-template/blob/main/README.de.md).
-<!-- end of next steps -->
 
+<!-- end of next steps -->
 A look for the scoreboard of [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts-for-autodarts) in Home Assistant.
 
 ![A 501 with {name}](pictures/501-tv.png)
