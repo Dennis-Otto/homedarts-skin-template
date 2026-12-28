@@ -33,11 +33,11 @@ const styles = `
   .side.up { background: var(--color); color: #10131c; }
   .side.out { opacity: .5; }
   .side.bust { animation: shake .4s; }
-  .name { font-size: min(14cqh, 12cqw); max-width: 90%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .name { flex: none; font-size: min(14cqh, 12cqw); max-width: 90%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .score { font-size: min(48cqh, 36cqw); line-height: 1; font-weight: 800; color: var(--color); animation: pop .3s; }
   .up .score { color: inherit; }
-  .cricket .score, .killer .score { font-size: min(32cqh, 27cqw); }
-  .marks { font-size: min(9cqh, 8cqw); max-width: 90%; display: flex; flex-wrap: wrap; justify-content: center; gap: .1em 1em; }
+  .cricket .score, .killer .score { font-size: min(30cqh, 27cqw); }
+  .marks { font-size: min(8.5cqh, 8cqw); max-width: 94%; display: flex; flex-wrap: wrap; justify-content: center; gap: .1em 1em; }
   .marks .dead { opacity: .4; }
   .note { font-size: min(13cqh, 12cqw); max-width: 94%; min-height: 1.1em; }
   .surprise { position: absolute; right: 3cqw; top: 4cqh; font-size: min(26cqh, 18cqw); animation: jump 1.2s; }
@@ -53,6 +53,7 @@ const styles = `
   version: "1.0.0",
   api: 1,
   issues: "https://github.com/Dennis-Otto/homedarts-skin-template/issues",
+  from: import.meta.url, // so it finds the files that you put beside this one, such as a picture
   colors: { background: "#10131c", text: "#ffffff", muted: "#aab2c5", line: "#3a4256", accent: "#ffd23f", tile: "#1d2230" },
   styles,
   scenes: {

@@ -20,9 +20,9 @@ Dein Skin trägt jetzt überall seinen Namen, im Beispiel *Neon Night*, und stat
 
 ## 2. Ändere ihn und sieh zu
 
-**Öffne die Spielwiese** mit dem ersten Link in dem Kasten. Sie kann nicht wissen, dass der Skin deiner ist, darum fragt sie zuerst: Wähle **Diesen Skin zeigen**. Dann spielt er ein aufgezeichnetes Spiel, neben seinem Code. Ändere etwas, und du siehst es sofort.
+**Öffne die Spielwiese** mit dem ersten Link in dem Kasten. Sie kann nicht wissen, dass der Skin deiner ist, darum fragt sie zuerst: Wähle **… zeigen**, die Schaltfläche mit dem Namen deines Repositorys. Dann spielt er ein aufgezeichnetes Spiel, neben seinem Code. Ändere etwas, und du siehst es sofort.
 
-<img src=".github/setup/playground.de.webp" alt="Die Spielwiese: links die Anzeigetafel mit dem Skin, darunter Knöpfe, die zu einer 180, einem Überwerfen oder einem gewonnenen Leg führen, und rechts sein Code mit einem Feld für jede Farbe" width="100%">
+<img src=".github/setup/playground.de.webp" alt="Die Spielwiese: Ein Kasten oben sagt, wessen Skin das ist, und dass in diesem Browser bleibt, was du änderst. Links ist die Anzeigetafel mit dem Skin, darunter die Schaltflächen, um das Spiel Zug um Zug abzuspielen, und rechts sein Code mit einem Feld für jede Farbe" width="100%">
 
 Probier zuerst eins davon:
 
@@ -35,9 +35,11 @@ Probier zuerst eins davon:
 
 Oder fang neu an und zeichne etwas ganz anderes: Alles, was dein Bild wissen kann, etwa die Darts im Board, die Marks im Cricket oder wer als Nächstes wirft, steht in [homedarts-skin.d.ts](homedarts-skin.d.ts), jeweils mit einem Kommentar auf Englisch.
 
-**Behalte es, bevor du die Seite schließt,** denn die Spielwiese vergisst einen Skin von GitHub: Markiere den ganzen Code und kopiere ihn. Öffne den zweiten Link in dem Kasten, *deine Datei auf GitHub*, setz den Code dort an die Stelle des alten und wähle **Commit changes**. GitHub nennt jede gespeicherte Änderung einen *Commit*, und du kannst zu jedem zurück.
+**Bring es zu GitHub, wenn es dir gefällt.** Nur was dort steht, kommt auf deine Anzeigetafel und zu anderen. Wähle auf der Spielwiese **Code kopieren**. Öffne den zweiten Link in dem Kasten, *deine Datei auf GitHub*, setz den Code dort an die Stelle des alten und wähle **Commit changes**. GitHub nennt jede gespeicherte Änderung einen *Commit*, und du kannst zu jedem zurück. **Neu laden** auf der Spielwiese zeigt, was jetzt auf GitHub steht.
 
-**Du sagst lieber, was du willst?** Wähle in der Spielwiese *Für eine KI kopieren*, füg es in einen Chat ein und beschreib deinen Skin. Eine KI, die in deinem Repository arbeitet, etwa Claude Code oder Copilot, findet alles Nötige in [AGENTS.md](AGENTS.md): *Mach mir einen Skin, der wie ein alter Flipper aussieht.*
+**Du bist noch nicht fertig?** Dein Browser behält, was du geändert hast. Beim nächsten Besuch bietet die Spielwiese **Mit meinen Änderungen … weitermachen** an.
+
+**Du sagst lieber, was du willst?** Wähle auf der Spielwiese *Für eine KI kopieren*, füg es in einen Chat ein und beschreib deinen Skin. Eine KI, die in deinem Repository arbeitet, etwa Claude Code oder Copilot, findet alles Nötige in [AGENTS.md](AGENTS.md): *Mach mir einen Skin, der wie ein alter Flipper aussieht.*
 
 **Du hast einen eigenen Editor?** Klone das Repository und lass die Spielwiese seinem Ordner folgen: Sie zeigt, was du speicherst. In Visual Studio Code vervollständigen sich die Felder von selbst.
 
@@ -46,15 +48,15 @@ Oder fang neu an und zeichne etwas ganz anderes: Alles, was dein Bild wissen kan
 1. Öffne in Home Assistant **Einstellungen → Marketplace** und dort **Über Link hinzufügen**. In Home Assistant 2026.10 und älter öffne [HACS](https://hacs.xyz) und in seinem Menü (⋮) **Benutzerdefinierte Repositories**.
 2. Gib die Adresse deines Repositorys ein und wähle *Dashboard* als Typ.
 3. Öffne deinen Skin in der Liste, wähle **Installieren** und lade die Seite neu, wenn Home Assistant darum bittet.
-4. Öffne den Editor der Karte mit der Anzeigetafel und wähle deinen Skin unter **Aussehen**.
+4. Öffne auf der Anzeigetafel **Menü → Ton & Show → Aussehen** und wähle deinen Skin. **10 Sekunden ausprobieren** zeigt ihn, bevor du dich entscheidest. *Aussehen* gibt es auch im Editor der Karte mit der Anzeigetafel, und in einem HomeDarts vor 2.27 nur dort.
 
 **Nach jeder Änderung:** Öffne deinen Skin im Marketplace und wähle in seinem Menü (⋮) **Informationen aktualisieren**. Danach **Aktualisieren**.
 
 ## 4. Ist alles in Ordnung?
 
-Eine Minute nach jeder Änderung steht in deinem Repository ein grüner Haken oder ein rotes Kreuz dahinter. Die Prüfung hat jeden Zug aller aufgezeichneten Spiele gezeichnet, auf einem Fernseher, einem Tablet und einem Handy, mit langen Namen und in jeder Sprache. Wähle den Haken oder das Kreuz, dann **Details** und **Summary**: Dort steht in einfachen Worten, auf Englisch, was zu beheben ist, und darunter liegen Bilder deines Skins.
+Eine Minute nach jeder Änderung steht in deinem Repository ein grüner Haken oder ein rotes Kreuz dahinter. Die Prüfung hat jeden Zug aller aufgezeichneten Spiele gezeichnet, auf einem Fernseher, einem Tablet, einem Handy und in einer Spalte, mit langen Namen und in jeder Sprache. Wähle den Haken oder das Kreuz, dann **Details** und **Summary**: Dort steht in einfachen Worten, auf Englisch, was zu beheben ist, und darunter liegen Bilder deines Skins.
 
-Dieselbe Prüfung gibt es in der Spielwiese, auf Deutsch, mit *Prüfe meinen Skin*.
+Dieselbe Prüfung gibt es auf der Spielwiese, auf Deutsch, mit *Prüfe meinen Skin*.
 
 ## 5. Veröffentliche ihn
 
@@ -82,10 +84,20 @@ Vor dem ersten Mal:
 
 ## Ein großer Skin
 
-Ein Skin kann mehr haben: Einstellungen, Schriften, Töne, eine Zeichenfläche, 3D. [Wie Skins funktionieren](https://dennis-otto.github.io/homedarts-for-autodarts/de/skins.html) erklärt das alles.
+Ein Skin kann mehr haben: Einstellungen, Schriften, Töne, eine Zeichenfläche, 3D. [Wie Skins funktionieren](https://dennis-otto.github.io/homedarts-for-autodarts/de/skins.html) erklärt das alles. Diese Teile stehen neben `scenes`, und jeder geht für sich allein:
+
+| Teil | Was er bringt |
+| --- | --- |
+| [`music`](https://dennis-otto.github.io/homedarts-for-autodarts/de/skins.html#musik) | Musik, die mit dem Spiel mitgeht und leise wird, bevor der Caller spricht. Eine Datei und ihr Tempo genügen |
+| [`moment`](https://dennis-otto.github.io/homedarts-for-autodarts/de/skins.html#große-momente) | Etwas Großes über der Anzeigetafel, bei einer 180, einem Überwerfen oder einem gewonnenen Match. Es darf ein Film sein |
+| [`pictures`](https://dennis-otto.github.io/homedarts-for-autodarts/de/skins.html#ein-bild-das-sich-bewegt) | Deine eigenen Bilder der Spiele in der Spielauswahl, für ein Spiel oder für alle. Sie dürfen sich bewegen |
+| [`rest`](https://dennis-otto.github.io/homedarts-for-autodarts/de/skins.html#einstellungen-schriften-und-dateien) | Ein freier Platz in deinem Bild, an dem die kleinen Sticker von HomeDarts keinen Punktestand verdecken |
+| [`pages`](https://dennis-otto.github.io/homedarts-for-autodarts/de/skins.html#seiten) | Ganze eigene Seiten, etwa die Regeln oder eine andere Spielauswahl |
+| [`about`, `author`, `picture`](https://dennis-otto.github.io/homedarts-for-autodarts/de/skins.html#einen-eigenen-machen) | Wie *Ton & Show* deinen Skin vorstellt, wenn jemand ein Aussehen wählt |
 
 - **Mehr Dateien** kommen auch in `dist/`, nebeneinander und ohne Ordner: Öffne ihn auf GitHub und wähle **Add file → Upload files**. Im Code ist `ui.file("board.svg")` die Adresse einer davon.
 - **Ein Build,** für einen Skin aus vielen Modulen oder mit einer Bibliothek: Leg eine `package.json` mit ihrer Lock-Datei dazu. Die Prüfung führt dann `npm run build` und `npm test` aus und sagt dir, wenn in `dist/` nicht liegt, was der Build macht. *Publish* schreibt die Version auch in `package.json`, also lass deinen Build sie von dort nehmen.
+- **Welches HomeDarts er braucht:** Der Skin, mit dem du anfängst, läuft ab 2.13, und ein älteres HomeDarts lässt einen Teil weg, den es nicht kennt, etwa die Musik. Geht dein Skin nicht ohne etwas Neueres, schreib die Version in deinen Code, etwa `needs: "2.30"`, und in die Readme, unter *Install it*.
 
 ## Etwas stimmt nicht?
 

@@ -5,7 +5,7 @@ This repository is a skin: another look for the scoreboard of HomeDarts for Auto
 ## Read first
 
 - **The rules, the types, an example and the state of every game, in one file:** <https://dennis-otto.github.io/homedarts-for-autodarts/skins/homedarts-skins.txt>. It is made for you. Read it before you write a line; what it doesn't name doesn't exist.
-- **`homedarts-skin.d.ts`** has every field with a comment. It is that of the day on which this repository was made: the text above is newer.
+- **`homedarts-skin.d.ts`** has every field with a comment. It is that of the day on which this repository was made: the text above is newer. The check says so once it is old, and `curl -fsSO https://dennis-otto.github.io/homedarts-for-autodarts/skins/homedarts-skin.d.ts` brings today's.
 - **The skin** is the file in `dist/` that pushes into `window.homedartsSkins`.
 
 ## The skin
@@ -16,6 +16,8 @@ This repository is a skin: another look for the scoreboard of HomeDarts for Auto
 - Nothing from the internet, neither code nor fonts nor pictures, and nothing that the person may not pass on. A font, a sound or a library has a licence: put its text beside it.
 - Every value goes into the HTML through `ui.html`. The name of a player can be `<b>`.
 - It has to be readable from three metres away, on a TV as on a phone: with one side and with eight, with long names, and with less motion. Never let anything large flash more than three times a second.
+- A skin is more than its picture, and each part works on its own: `music` for the whole evening, as a room without it gets quiet between two darts; `moment` for a 180 or a match that is won; `pictures` of the games for the new game screen; `rest`, a place where the stickers of HomeDarts cover no score; `about`, `author` and `picture`, with which *Sound & show* introduces the skin. Offer the next one when the picture stands.
+- The skin works from HomeDarts 2.13 on. Where it can't do without something newer, write that version into `needs` and into the readme.
 - Surprise people. Big moments such as a 180 deserve something big, and small ones too: three doubles, three misses, the famous 26.
 
 ## Check it, and look at it

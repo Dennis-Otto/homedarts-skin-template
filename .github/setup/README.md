@@ -5,7 +5,7 @@
 > [!TIP]
 > **Your skin runs. These are your next steps.** Only this box is for you: it goes away when you publish.
 >
-> 1. **[Open your skin in the playground](https://dennis-otto.github.io/homedarts-for-autodarts/playground/index.html?repo={address})**, select *Show this skin*, change something, and copy the code before you close the page.
+> 1. **[Open your skin in the playground](https://dennis-otto.github.io/homedarts-for-autodarts/playground/index.html?repo={address})**, select *Show {address}*, and change something. When you like it, select *Copy the code*.
 > 2. **[Open your file on GitHub](https://github.com/{address}/edit/main/dist/{repository}.js)**, put the code in place of the old one, and select *Commit changes*.
 > 3. [Put it on your scoreboard](#install-it), as everybody else will.
 > 4. [Change this page](https://github.com/{address}/edit/main/README.md): say below in a sentence what your skin looks like.
@@ -32,7 +32,7 @@ You need [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts-for-
 
 1. Select the button above. Or open **Settings → Marketplace → Add from link** in Home Assistant, enter `https://github.com/{address}`, and choose *Dashboard* as its type. Home Assistant 2026.10 and older have no Marketplace yet: take the same steps in [HACS](https://hacs.xyz), under **⋮ → Custom repositories**.
 2. Select **Install**, and reload the page when Home Assistant asks for it.
-3. Open the editor of the scoreboard card, and choose **Look → {name}**.
+3. On the scoreboard, open **Menu → Sound & show → Look**, and choose **{name}**. *Look* is in the editor of the scoreboard card as well, and in a HomeDarts older than 2.27 only there.
 
 Something is wrong? [Tell me about it](https://github.com/{address}/issues). With *Look: Standard*, the scoreboard is as before.
 
