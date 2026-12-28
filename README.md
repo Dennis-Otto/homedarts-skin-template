@@ -20,9 +20,9 @@ Your skin now has its name everywhere, *Neon Night* in the example, and this gui
 
 ## 2. Change it, and see it
 
-**Open the playground** with the first link in that box. It can't know that the skin is yours, so it asks first: select **Show this skin**. Then it plays a recorded game, beside its code. Change something, and you see it at once.
+**Open the playground** with the first link in that box. It can't know that the skin is yours, so it asks first: select **Show …**, the button with the name of your repository. Then it plays a recorded game, beside its code. Change something, and you see it at once.
 
-<img src=".github/setup/playground.webp" alt="The playground: on the left the scoreboard with the skin, below it buttons that lead to a 180, a bust or a won leg, and on the right its code with a field for each color" width="100%">
+<img src=".github/setup/playground.webp" alt="The playground: a box at the top says whose skin this is, and that what you change stays in this browser. On the left is the scoreboard with the skin, below it the buttons to play the game move by move, and on the right its code with a field for each color" width="100%">
 
 Try one of these first:
 
@@ -35,7 +35,9 @@ Try one of these first:
 
 Or begin anew and draw something quite different: all that your picture can know, such as the darts in the board, the marks in Cricket or who throws next, is in [homedarts-skin.d.ts](homedarts-skin.d.ts), with a comment for each.
 
-**Keep it before you close the page,** as the playground forgets a skin from GitHub: select all of the code and copy it. Open the second link in the box, *your file on GitHub*, put the code in place of the old one there, and select **Commit changes**. GitHub calls every saved change a *commit*, and you can go back to each of them.
+**Bring it to GitHub when you like it.** Only what is there gets to your scoreboard and to other people. In the playground, select **Copy the code**. Open the second link in the box, *your file on GitHub*, put the code in place of the old one there, and select **Commit changes**. GitHub calls every saved change a *commit*, and you can go back to each of them. **Load it again** in the playground shows what is on GitHub now.
+
+**You aren't done yet?** Your browser keeps what you have changed. With your next visit, the playground offers **Go on with my changes …**.
 
 **You would rather say what you want?** Select *Copy for an AI* in the playground, paste it into a chat and describe your skin. An AI that works in your repository, such as Claude Code or Copilot, finds all it needs in [AGENTS.md](AGENTS.md): *Make me a skin that looks like an old pinball machine.*
 
@@ -46,13 +48,13 @@ Or begin anew and draw something quite different: all that your picture can know
 1. In Home Assistant, open **Settings → Marketplace**, and there **Add from link**. In Home Assistant 2026.10 and older, open [HACS](https://hacs.xyz) and, in its menu (⋮), **Custom repositories**.
 2. Enter the address of your repository, and choose *Dashboard* as its type.
 3. Open your skin in the list, select **Install**, and reload the page when Home Assistant asks for it.
-4. Open the editor of the scoreboard card, and choose your skin under **Look**.
+4. On the scoreboard, open **Menu → Sound & show → Look**, and choose your skin. **Try for 10 seconds** shows it before you decide. *Look* is in the editor of the scoreboard card as well, and in a HomeDarts older than 2.27 only there.
 
 **After every change:** open your skin in the Marketplace, and in its menu (⋮) select **Refresh information**. Then **Update**.
 
 ## 4. Is it all right?
 
-A minute after every change, your repository has a green tick or a red cross behind the change. The check has drawn every move of all recorded games, on a TV, a tablet and a phone, with long names and in every language. Select the tick or the cross, then **Details** and **Summary**: there it says in plain words what to repair, and below it are pictures of your skin.
+A minute after every change, your repository has a green tick or a red cross behind the change. The check has drawn every move of all recorded games, on a TV, a tablet, a phone and in a column, with long names and in every language. Select the tick or the cross, then **Details** and **Summary**: there it says in plain words what to repair, and below it are pictures of your skin.
 
 You can do the same check in the playground, with *Check my skin*.
 
@@ -82,10 +84,20 @@ Then open **Actions → Publish → Run workflow**, say what is new, and select 
 
 ## A big skin
 
-A skin can have more: settings, fonts, sounds, a canvas, 3D. [How skins work](https://dennis-otto.github.io/homedarts-for-autodarts/skins.html) explains all of it.
+A skin can have more: settings, fonts, sounds, a canvas, 3D. [How skins work](https://dennis-otto.github.io/homedarts-for-autodarts/skins.html) explains all of it. These parts stand beside `scenes`, and each works on its own:
+
+| Part | What it brings |
+| --- | --- |
+| [`music`](https://dennis-otto.github.io/homedarts-for-autodarts/skins.html#music) | Music that goes along with the game, and gets quiet before the caller speaks. One file and its tempo are enough |
+| [`moment`](https://dennis-otto.github.io/homedarts-for-autodarts/skins.html#big-moments) | Something big over the scoreboard, for a 180, a bust or a match that is won. It can be a film |
+| [`pictures`](https://dennis-otto.github.io/homedarts-for-autodarts/skins.html#a-picture-that-moves) | Your own pictures of the games on the new game screen, for one game or for all. They may move |
+| [`rest`](https://dennis-otto.github.io/homedarts-for-autodarts/skins.html#settings-fonts-and-files) | A free place in your picture, where the small stickers of HomeDarts cover no score |
+| [`pages`](https://dennis-otto.github.io/homedarts-for-autodarts/skins.html#pages) | Whole pages of your own, such as rules or another new game screen |
+| [`about`, `author`, `picture`](https://dennis-otto.github.io/homedarts-for-autodarts/skins.html#make-your-own) | How *Sound & show* introduces your skin to those who choose a look |
 
 - **More files** go into `dist/` as well, side by side without folders: open it on GitHub, and select **Add file → Upload files**. In the code, `ui.file("board.svg")` is the address of one.
 - **A build**, for a skin in many modules or with a library: add a `package.json` with its lock file. The check then runs `npm run build` and `npm test`, and tells you when `dist/` isn't what the build makes. *Publish* writes the version into `package.json` too, so let your build take it from there.
+- **Which HomeDarts it needs:** the skin that you begin with runs from 2.13 on, and an older HomeDarts leaves out a part that it doesn't know, such as the music. If your skin can't do without something newer, write the version into your code, such as `needs: "2.30"`, and into the readme, under *Install it*.
 
 ## Something is wrong?
 
